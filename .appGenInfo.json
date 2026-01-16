@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Wed Dec 17 2025 05:18:27 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "OData URL",
+    "metadataFilename": "",
+    "serviceUrl": "https://my414478-api.s4hana.cloud.sap/sap/opu/odata/sap/ZMFG_SERIALIZATION_APP_V2",
+    "appName": "mfgserial",
+    "appTitle": "Manufacturing FG Serialization",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.136.12",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.0",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZICDS_EWM_9001_P01_V1"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "to_SplitItem"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
